@@ -1,0 +1,14 @@
+D:\Test\tongcacphantu\tongcacphantu\bin\Debug\net8.0\tongcacphantu.exe
+D:\Test\tongcacphantu\tongcacphantu\bin\Debug\net8.0\tongcacphantu.deps.json
+D:\Test\tongcacphantu\tongcacphantu\bin\Debug\net8.0\tongcacphantu.runtimeconfig.json
+D:\Test\tongcacphantu\tongcacphantu\bin\Debug\net8.0\tongcacphantu.dll
+D:\Test\tongcacphantu\tongcacphantu\bin\Debug\net8.0\tongcacphantu.pdb
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.AssemblyInfoInputs.cache
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.AssemblyInfo.cs
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.csproj.CoreCompileInputs.cache
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.dll
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\refint\tongcacphantu.dll
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.pdb
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\tongcacphantu.genruntimeconfig.cache
+D:\Test\tongcacphantu\tongcacphantu\obj\Debug\net8.0\ref\tongcacphantu.dll
